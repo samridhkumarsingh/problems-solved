@@ -612,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/samridhkumarsingh/problems-solved/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/samridhkumarsingh/problems-solved/tree/master/0938-range-sum-of-bst) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/samridhkumarsingh/problems-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
@@ -635,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/samridhkumarsingh/problems-solved/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/samridhkumarsingh/problems-solved/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/0543-diameter-of-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/samridhkumarsingh/problems-solved/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/samridhkumarsingh/problems-solved/tree/master/0938-range-sum-of-bst) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 ## Binary Tree
@@ -663,6 +665,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/samridhkumarsingh/problems-solved/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/samridhkumarsingh/problems-solved/tree/master/0938-range-sum-of-bst) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/samridhkumarsingh/problems-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
@@ -675,6 +678,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/samridhkumarsingh/problems-solved/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/samridhkumarsingh/problems-solved/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/0226-invert-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/samridhkumarsingh/problems-solved/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## DP on Trees
 |  |
 | ------- |
@@ -706,6 +710,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0450-delete-node-in-a-bst](https://github.com/samridhkumarsingh/problems-solved/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/samridhkumarsingh/problems-solved/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/samridhkumarsingh/problems-solved/tree/master/0938-range-sum-of-bst) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/samridhkumarsingh/problems-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/samridhkumarsingh/problems-solved/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
